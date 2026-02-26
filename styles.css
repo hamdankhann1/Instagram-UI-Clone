@@ -1,4 +1,50 @@
+    @font-face {
+    font-family: 'Instagram Sans Regular';
+    font-style: normal;
+    font-weight: normal;
+    src: local('Instagram Sans Regular'), url('Font/Instagram Sans.woff') format('woff');
+    }
+    
+
+    @font-face {
+    font-family: 'Instagram Sans Light';
+    font-style: normal;
+    font-weight: normal;
+    src: local('Instagram Sans Light'), url('Font/Instagram Sans Light.woff') format('woff');
+    }
+    
+
+    @font-face {
+    font-family: 'Instagram Sans Medium';
+    font-style: normal;
+    font-weight: normal;
+    src: local('Instagram Sans Medium'), url('Font/Instagram Sans Medium.woff') format('woff');
+    }
+    
+
+    @font-face {
+    font-family: 'Instagram Sans Bold';
+    font-style: normal;
+    font-weight: normal;
+    src: local('Instagram Sans Bold'), url('Font/Instagram Sans Bold.woff') format('woff');
+    }
+    
+
+    @font-face {
+    font-family: 'Instagram Sans Headline Regular';
+    font-style: normal;
+    font-weight: normal;
+    src: local('Instagram Sans Headline Regular'), url('Font/Instagram Sans Headline.woff') format('woff');
+    }
 *{
     margin: 0;
     padding: 0;
+}
+#sidebar{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    height: 100%;
+    width: 15%;
 }
